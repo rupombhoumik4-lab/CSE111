@@ -1,2 +1,3 @@
 # CSE111
-This is my first repo.
+This is my first GIT repository.
+Author - Rupom
